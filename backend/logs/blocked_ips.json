@@ -1,0 +1,23 @@
+{
+  "198.51.100.22": {
+    "timestamp": "2026-03-30T15:26:13.925996Z",
+    "attack_type": "Probe",
+    "reason": "Auto-blocked: Probe",
+    "firewall_ok": false,
+    "message": "The requested operation requires elevation (Run as administrator)."
+  },
+  "45.33.32.156": {
+    "timestamp": "2026-03-30T15:26:17.857592Z",
+    "attack_type": "Probe",
+    "reason": "Auto-blocked: Probe",
+    "firewall_ok": false,
+    "message": "The requested operation requires elevation (Run as administrator)."
+  },
+  "203.0.113.5": {
+    "timestamp": "2026-04-01T04:06:18.971825Z",
+    "attack_type": "R2L",
+    "reason": "Auto-blocked: R2L",
+    "firewall_ok": false,
+    "message": "The requested operation requires elevation (Run as administrator)."
+  }
+}
